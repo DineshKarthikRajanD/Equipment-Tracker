@@ -1,0 +1,26 @@
+# Eclipse workspace internals (only relevant if using Option B)
+.metadata/
+
+# Backend (Maven/Eclipse)
+**/target/
+*.class
+.settings/
+.classpath
+.project
+
+# Frontend (Node/Vite)
+**/node_modules/
+**/dist/
+**/.vite/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment files (if you ever add secrets)
+.env
